@@ -35,15 +35,16 @@
 ```yaml
 Name: Sahil Yadav
 Tagline: "I AM ATOMIC ⚛️"
-Education: B.Tech CSE (Data Science)
+Education: "Final-year B.Tech Computer Science & Engineering (Data Science), ASET, Amity University Uttar Pradesh, Noida"
 Location: India 🇮🇳
+Research_focus:
+  - Security of LLM agents, including indirect prompt injection
+  - Retrieval-augmented generation and agentic automation
+  - Small local LLMs that run offline on a laptop GPU
 Current_focus:
-  - Artificial Intelligence & Machine Learning
-  - Data Science & Data Analysis
-  - Deep Learning & Neural Networks
-  - Natural Language Processing (NLP)
-  - Large Language Models (LLMs)
-  - Data Pipelines & MLOps
+  - Large Language Models (LLMs), agents & AI automation
+  - Machine Learning, Deep Learning & NLP
+  - Computer vision for real-world evidence (CCTV, documents)
 
 Philosophy: "Always learning, always improving — one epoch at a time."
 Fun_fact: "I debug my life like I debug my code — with print statements and patience."
@@ -52,11 +53,9 @@ Fun_fact: "I debug my life like I debug my code — with print statements and pa
 <br>
 
 - ⚛️ &nbsp;**Tagline:** `I AM ATOMIC !!`
-- 🎓 &nbsp;B.Tech CSE (Data Science) student
-- 🤖 &nbsp;Building skills in **AI, ML, and Data Science**
-- 🔬 &nbsp;Focused on solving **real-world problems** with data
-- 🧠 &nbsp;Exploring **LLMs, NLP, Deep Learning & Computer Vision**
-- 📊 &nbsp;Passionate about turning raw data into actionable insights
+- 🔬 &nbsp;Researching **LLM security, RAG, agents, automation, and offline AI**
+- 🎓 &nbsp;Final-year B.Tech CSE (Data Science) student at ASET, Amity University Uttar Pradesh, Noida
+- 🤖 &nbsp;Building and evaluating practical AI systems, including locally run LLM agents
 - 🚀 &nbsp;Always learning, always improving — **one epoch at a time**
 
 <br>
@@ -65,6 +64,32 @@ Fun_fact: "I debug my life like I debug my code — with print statements and pa
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <!-- ═══════════════ CONNECT WITH ME ═══════════════ -->
+
+## 🔬 &nbsp;Research
+
+**Indirect prompt injection in tool-using LLM agents** — benchmark of defences for small, locally run agents, with 8,080 agent runs and human-labelled outcomes. The paper is written and not yet published. [Code, documents, and run logs](https://github.com/SahilYadav-op/indirect-prompt-injection-agents)
+
+- Security and evaluation of LLM agents exposed to indirect prompt injection
+- Retrieval-augmented generation with reliable evidence grounding
+- Agentic automation and small LLMs running offline on laptop GPUs
+
+<br>
+
+## 🚀 &nbsp;Featured Projects
+
+| Project | What it is | Tech and links |
+|---|---|---|
+| **RAVEN-X** | Offline forensic intelligence cyberdeck for police first responders: phone triage, money-trail and case links, evidence-cited briefs, and natural-language CCTV search. Includes QLoRA fine-tuning of Qwen3-VL-2B (71% to 83% clip-check accuracy on held-out clips). | Team BLACKWING, Surakshit Bharat Innovation Challenge (private repo) · Python, PyTorch, Transformers, Ollama, FastAPI, React, TypeScript, Tailwind CSS |
+| **Indirect prompt injection in tool-using LLM agents** | Defence benchmark for small local agents, with 8,080 runs, human-labelled outcomes, and a written, unpublished paper. | [Repository](https://github.com/SahilYadav-op/indirect-prompt-injection-agents) |
+| **RAG Document QA** | PDF question answering with retrieve-and-rerank RAG and 115 automated tests. | Cohere, Pinecone, PyMuPDF, Streamlit · [Repo](https://github.com/SahilYadav-op/rag-document-qa) · [Demo](https://rag-document-app-mini-project.streamlit.app/) |
+| **India Food Health Index** | Rates packaged food sold in India from back-of-pack labels; deployed on Streamlit Cloud with 47 automated tests. | [Repository](https://github.com/SahilYadav-op/india-food-health-index) |
+| **GreenPulse** | Fuzzy-logic traffic-signal controller tuned by NSGA-II on a car-by-car junction simulator. | [Repo](https://github.com/SahilYadav-op/greenpulse-traffic-signal) · [Demo](https://greenpulse-traffic-signal-mini-project.streamlit.app/) |
+| **Amizone Feedback Autopilot** | Browser automation for faculty-feedback forms after the student signs in and solves the CAPTCHA. | [Repository](https://github.com/SahilYadav-op/amizone-feedback-autopilot) |
+| **OBS MCP server** | Model Context Protocol server with 30 tools for controlling OBS Studio scenes, sources, and recording. | Model Context Protocol (MCP) |
+
+Also built facial emotion recognition, heart-disease classification, consumer shopping trends analysis, AQI prediction, car-price analysis, and vehicle detection on Indian roads. Contributed 7 pull requests to [Nexacad](https://github.com/TridentifyIshaan/Nexacad).
+
+<br>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp;Connect With Me
 
@@ -137,6 +162,15 @@ Fun_fact: "I debug my life like I debug my code — with print statements and pa
   <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logo=cohere&logoColor=white" alt="Cohere"/>
+  <img src="https://img.shields.io/badge/Sentence--Transformers-444444?style=for-the-badge&logo=huggingface&logoColor=white" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/PEFT%20%2F%20QLoRA-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="PEFT / QLoRA"/>
+  <img src="https://img.shields.io/badge/Unsloth-FF7F50?style=for-the-badge&logoColor=white" alt="Unsloth"/>
+  <img src="https://img.shields.io/badge/faster--whisper-333333?style=for-the-badge&logoColor=white" alt="faster-whisper"/>
+  <img src="https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge&logoColor=white" alt="PaddleOCR"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" alt="Pinecone"/>
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-6C3BAA?style=for-the-badge&logoColor=white" alt="Model Context Protocol"/>
 </p>
 
 ### 🗄️ Databases & Storage
@@ -165,6 +199,11 @@ Fun_fact: "I debug my life like I debug my code — with print statements and pa
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/NetworkX-333333?style=for-the-badge&logoColor=white" alt="NetworkX"/>
+  <img src="https://img.shields.io/badge/WSL2-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="WSL2"/>
 </p>
 
 <br>
@@ -217,23 +256,23 @@ Fun_fact: "I debug my life like I debug my code — with print statements and pa
   <tr>
     <td align="center" width="200">
       <img src="https://img.shields.io/badge/-🔬%20Research-00d4ff?style=flat-square&labelColor=0d1117" alt="Research"/><br>
-      <b>Deep Learning</b><br>
-      <sub>Neural Networks & Architectures</sub>
+      <b>LLM Agent Security</b><br>
+      <sub>Indirect prompt-injection paper</sub>
     </td>
     <td align="center" width="200">
       <img src="https://img.shields.io/badge/-🤖%20Building-c724b1?style=flat-square&labelColor=0d1117" alt="Building"/><br>
-      <b>LLM Applications</b><br>
-      <sub>RAG, Fine-tuning & Agents</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="https://img.shields.io/badge/-📊%20Analyzing-ff6b6b?style=flat-square&labelColor=0d1117" alt="Analyzing"/><br>
-      <b>Data Pipelines</b><br>
-      <sub>ETL & Feature Engineering</sub>
+      <b>RAVEN-X</b><br>
+      <sub>Offline forensic AI · Surakshit Bharat hackathon</sub>
     </td>
     <td align="center" width="200">
       <img src="https://img.shields.io/badge/-🧠%20Learning-6c3baa?style=flat-square&labelColor=0d1117" alt="Learning"/><br>
-      <b>MLOps & Deployment</b><br>
-      <sub>Scaling ML in Production</sub>
+      <b>Agent Evaluation</b><br>
+      <sub>Benchmarks, RAG grounding & automation</sub>
+    </td>
+    <td align="center" width="200">
+      <img src="https://img.shields.io/badge/-💼%20Open%20to-ff6b6b?style=flat-square&labelColor=0d1117" alt="Open to"/><br>
+      <b>AI/ML Roles</b><br>
+      <sub>Research-minded engineering</sub>
     </td>
   </tr>
 </table>
